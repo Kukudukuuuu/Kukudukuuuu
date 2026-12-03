@@ -1,16 +1,98 @@
-## Hi there 👋
+```text
+  _  __      _              _
+ | |/ /     | |            | |
+ | ' / _   _| | ___   _   _| | ___   ___
+ |  < | | | | |/ / | | | | | |/ _ \ / _ \
+ | . \| |_| |   <| |_| | |_| | (_) | (_) |
+ |_|\_\\__,_|_|\_\\__, |\__,_|\___/ \___/
+                   __/ |
+                  |___/
+```
 
-<!--
-**Kukudukuuuu/Kukudukuuuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">AFFU / SYSTEM PROFILE</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <samp>Independent learner · Linux enthusiast · Homelab tinkerer</samp>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  USER      affu                                               │
+│  SHELL     bash / fish                                        │
+│  OS        Arch Linux · Debian                                │
+│  DOMAIN    Linux · Python · Self-hosting                      │
+│  STATUS    always learning                                    │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### 01. /about
+
+```text
+$ cat about.txt
+
+Curious about how things work beneath the surface.
+
+Exploring Linux, system administration, networking,
+automation and self-hosted infrastructure.
+
+I enjoy experimenting, troubleshooting and building
+things that make me understand technology better.
+```
+
+### 02. /environment
+
+```text
+.
+├── operating-systems
+│   ├── Arch Linux
+│   └── Debian
+│
+├── languages
+│   └── Python
+│
+├── tools
+│   ├── Git
+│   ├── Docker
+│   └── Bash
+│
+└── interests
+    ├── Linux administration
+    ├── Homelab infrastructure
+    ├── Networking
+    ├── Open source
+    └── Artificial intelligence
+```
+
+### 03. /projects
+
+```text
+$ ls ~/projects
+
+A collection of experiments, personal projects
+and things built along the way.
+```
+
+→ Browse [repositories](https://github.com/Kukudukuuuu?tab=repositories)
+
+### 04. /contact
+
+```text
+┌─ CONNECTIONS ───────────────────────────────────────┐
+│                                                     │
+│  GITHUB    github.com/Kukudukuuuu                   │
+│  WEB       kukudukuuuu.space                        │
+│                                                     │
+└─────────────────────────────────────────────────────┘
+```
+
+---
+
+<p align="center">
+  <samp>─────── END OF FILE ───────</samp>
+</p>
+
+<p align="center">
+  <sub>built with curiosity. maintained with patience.</sub>
+</p>
